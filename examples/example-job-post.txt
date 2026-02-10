@@ -1,0 +1,39 @@
+Full-Stack Developer Needed for E-Learning Platform
+
+We're looking for an experienced full-stack developer to help us build an interactive e-learning platform from scratch. This is a 3-month project with possibility of ongoing maintenance work.
+
+Required Skills:
+- Strong experience with React and Next.js
+- Backend development with Node.js and Express
+- Database design (PostgreSQL preferred)
+- RESTful API development
+- User authentication and authorization
+- Payment integration (Stripe)
+- Responsive design and mobile-first approach
+
+Nice to Have:
+- Experience with video streaming platforms
+- Knowledge of AWS or cloud deployment
+- Previous e-learning or EdTech projects
+- Real-time features (chat, notifications)
+
+Project Scope:
+- User registration and profile management
+- Course creation and management interface for instructors
+- Video upload and streaming functionality
+- Payment processing for course purchases
+- Progress tracking for students
+- Quiz and assessment features
+- Admin dashboard for platform management
+
+Timeline: 12 weeks
+Budget: $8,000 - $12,000 (fixed price or hourly negotiable)
+
+We're a small startup with big ambitions. We value clear communication, regular updates, and someone who can work independently. We have designs ready and a clear product roadmap.
+
+Please share:
+1. Relevant portfolio examples (especially e-learning/education projects)
+2. Your estimated timeline
+3. Any questions or suggestions you have about the project
+
+Looking forward to your proposals!
